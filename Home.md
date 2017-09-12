@@ -1,4 +1,5 @@
 * Pedro Félix, Gabinete 20, CCISEL
+  * Horário de apoio: 3ª-feira, 14:00-17:00; 4ª-feira, 17:00-20:00
 * Filipe Freitas, Gabinete 6, CCISEL
 
 [Apresentação](introduction)
