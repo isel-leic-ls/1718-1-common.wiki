@@ -2,6 +2,8 @@
 
 ## Create local repositories and fetch information from the common repository
 
+A **single** group member should perform the following steps:
+
 1. Clone the group repo, located at <https://github.com/isel-leic-ls/1718-1-LI41N-Gxx>, to a local folder (which will be your local repo)
   * `git clone ...`
 1. The previous execution will set the group repo as `origin`. 
