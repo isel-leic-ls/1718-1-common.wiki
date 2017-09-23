@@ -1,6 +1,6 @@
 ## Goals ##
 
-The Software Laboratory project is comprised by the analysis, design and implementation of an information system to manage books and associated information. 
+The Software Laboratory project is comprised by the analysis, design and implementation of an information system to manage books, libraries, users and associated information. 
 Its development is divided into 4 phases, with incremental requirements published before the beginning of each phase.
 
 ## Domain
@@ -31,7 +31,7 @@ Each command is defined using the following generic structure
 where
 
 * the `method` defines the type of action to perform (e.g. `GET` or `POST`).
-* the `path` defines the resource on which the command is executed (e.g. `/movies` or `/movies/123`).
+* the `path` defines the resource on which the command is executed (e.g. `/books` or `/books/123`).
 * the `parameters` is a sequence of `name=value` pairs, separated by `&` (e.g. `name=LS&description=software+laboratory`). The same name can appear multiple times (e.g. author=1&author=2).
 
 ## Phase 1 requirements
