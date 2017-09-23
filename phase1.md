@@ -34,6 +34,8 @@ where
 * the `path` defines the resource on which the command is executed (e.g. `/books` or `/books/123`).
 * the `parameters` is a sequence of `name=value` pairs, separated by `&` (e.g. `name=LS&description=software+laboratory`). The same name can appear multiple times (e.g. author=1&author=2).
 
+Example: `POST /collections/123 name=LS+books&bid=123&bid=456` 
+
 ## Phase 1 requirements
 
 For phase 1, the management application must support the following commands.
