@@ -84,11 +84,11 @@ For phase 1, the management application must support the following commands.
 
 ### Tops
 
-* `GET /tops/{n}/collections/books/count - returns the `n` collections containing more books, sorted in decreasing order.
+* `GET /tops/{n}/collections/books/count` - returns the `n` collections containing more books, sorted in decreasing order.
 
-* `GET /tops/{n}/books/collections/count - returns the `n` books contained in more collections, sorted in decreasing order.
+* `GET /tops/{n}/books/collections/count` - returns the `n` books contained in more collections, sorted in decreasing order.
 
-* `GET /categories/{catstring}/books - returns all the books that have the category described by `catstring`. 
+* `GET /categories/{catstring}/books` - returns all the books that have the category described by `catstring`. 
 
 ## Non-functional requirements
 
