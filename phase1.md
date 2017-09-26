@@ -80,7 +80,7 @@ For phase 1, the management application must support the following commands.
 * `GET /collections/{cid}/books` - returns a list with all the books in the collection identified by `cid`.
 
 * `POST /collections/{cid}/books` - adds a book to a collections, given the following parameters
-    * `bid` - book name.
+    * `bid` - book identifier.
 
 ### Tops
 
