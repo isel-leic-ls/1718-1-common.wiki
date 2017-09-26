@@ -9,7 +9,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 
 * A _book_ is characterized at least by a ISBN identifier, title, release year, publisher and one or more authors. 
 A book may also have other attributes such as its categories, and associated images. 
-Movies can also belong to collections (e.g. 'LS books').
+Books can also belong to collections (e.g. 'LS books').
 
 * A _book instance_ is a physical copy of a book.
 
@@ -61,7 +61,7 @@ For phase 1, the management application must support the following commands.
     * `author` - author identifier (can occur one or more times).
     * `category`- book category (can occur one or more times). 
 
-  This command returns the movie unique identifier.
+  This command returns the book unique identifier.
 
 * `GET /books` - returns a list with all books.
 
