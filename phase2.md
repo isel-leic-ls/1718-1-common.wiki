@@ -75,7 +75,7 @@ The developed application must support the following additional commands.
 * `PUT /time` - defines the current system time, given the following parameters:
   * `utc` - the current time in the following format - `2017-10-15T04:49:22+00:00`. 
 
-#### Lending rules ####
+#### Leasing rules ####
 
 The business rules for the library are:
 
