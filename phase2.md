@@ -49,7 +49,7 @@ The developed application must support the following additional commands.
 
 * `GET /books/{bid}/instances` - returns an overview of the book instances, including how many instances there are, how many are available for lease and how many are leased.
 
-* `GET /instances/{iid}` - returns the status of the `iid` book instance, namely if is is leased or not.
+* `GET /instances/{iid}` - returns the status of the `iid` book instance, namely the book information and if it is leased or not.
 
 * `POST /users` - creates a new library user, given the following parameters
   * `name` - the user's name.
