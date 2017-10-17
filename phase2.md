@@ -62,7 +62,7 @@ The developed application must support the following additional commands.
 
 * `GET /users/{uid}/leases` - returns the list of current and past leases for the user identified by `uid`.
 
-* `GET /instances/{iid}/leases` - returns the list of current and past leases for the book identified by `iid`.
+* `GET /instances/{iid}/leases` - returns the list of current and past leases for the book instance identified by `iid`.
 
 * `POST /instances/{iid}/checkout` - checks out (leases) the book instance identified by `iid` from the library, returning the instance return date, if the checkout can be performed, or the reason why it cannot be performed (e.g. the user has already leased too many books). The command receives the following parameters:
   * `uid` - the identifier for the user leasing the book.
