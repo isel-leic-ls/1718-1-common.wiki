@@ -85,6 +85,7 @@ The business rules for the library are:
 * Any user can simultaneously have at most 3 short leases and 2 long leases.
 * Any instance returned after the due date introduces a penalty equal to double the number of days that exceeded that date.
   * A user cannot lease an instance while having another instance with an expired lease.
+  * Penalties due to different instances do add up.
   * After returning the last instance, an user is not allowed to lease any instance for `d` days, where `d` is the user's penalty number. 
 
 ### Interactive operation ###
