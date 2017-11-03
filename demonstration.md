@@ -76,4 +76,6 @@ authored by `D. Knuth`, with the categories `Electronic Documents` and `Desktop 
 
 1. Show leases by user `Alice`.
 
+1. Exit the application.
+
  
