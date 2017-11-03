@@ -1,4 +1,4 @@
-* Each group will have 13 minutes for their demonstration.
+* Each group will have 12 minutes for the showcase.
 * It is strongly recommended the creation of a script with all the commands to execute.
 * Each group should use a laptop with VGA or mini display port.
 
