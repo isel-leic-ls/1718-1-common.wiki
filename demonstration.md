@@ -1,6 +1,8 @@
-Each group will have 10 minutes for their demonstration.
-It is strongly recommended the creation of a script with all the commands to execute.
+* Each group will have 13 minutes for their demonstration.
+* It is strongly recommended the creation of a script with all the commands to execute.
+* Each group should use a laptop with VGA or mini display port.
 
+## Steps ##
 1. Clone the group repo to a new folder.
 
 1. Checkout the phase 2 tag (`0.2.*` tag).
