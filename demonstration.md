@@ -5,6 +5,8 @@ Each group will have 10 minutes for their demonstration.
 1. Use gradle to clean and build the project.
 1. Use gradle to clean and build the project again.
 1. Run `GET /time` command directly from the console (not from inside the application nor from the IDE). Ensure the application ends after showing the current time.
+1. Run `PUT /time 2017-11-01T00:00:00+00:00` command directly from the console.
+1. Wait at least one second and run `GET /time` directly from the console.
 1. List books directly from the console. Ensure the application ends after showing an empty list.
 1. Start the application without any parameters and execute the following commands from inside the application.
 1. Create user `Alice` with email `alice@example.com`
@@ -21,10 +23,40 @@ authored by `D. Knuth`, with the categories `Electronic Documents` and `Desktop 
 
 1. Create the book "Structure and Interpretation of Computer Programs" with ISBN `978-0262510875`, released in 1996, published by `MIT Press`, authored by `G. Sussman` and `H. Abelson`, with the categories `Software Development` and `Programming Languages`. Add 2 instances.
 
-1. Create the book "Programming in scheme" with ISBN `978-0894261152`, released in 1988, published by `Scientific Press`, authored by `G. Hutton`, with the categories `Programming Languages`. Add 1 instance.
+1. Create the book "Programming in Scheme" with ISBN `978-0894261152`, released in 1988, published by `Scientific Press`, authored by `H. Abelson`, with the categories `Programming Languages`. Add 1 instance.
 
-1. Create the book "Programming in Haskell" with ISBN `978-1316626221`, released in 2016, published by `Cambridge University Press`, authored by `D. Knuth`, with the categories `Mathematics`. Add 1 instance.
+1. Create the book "Programming in Haskell" with ISBN `978-1316626221`, released in 2016, published by `Cambridge University Press`, authored by `G. Hutton`, with the categories `Mathematics`. Add 1 instance.
 
-1.  
+1. Create the collection "Scheme" with the book "Programming in Scheme".
+
+1. Create the collection "Books by H. Abelson" with the books "Programming in Scheme" and "Structure and Interpretation of Computer Programs".
+
+1. Run `GET /tops/3/collections/books/count`
+
+1. Checkout books "The TeXbook" and "Programming in Scheme" by user `Alice` for one month.
+
+1. Checkout book "Programming in Haskell" by user `Alice` for one month. Ensure the checkout is not allowed.
+
+1. Show leases by user `Alice`.
+
+1. Show leases by user `Bruno`
+
+1. Run `PUT /time 2017-12-02T00:00:00+00:00`
+
+1. Checkout book "Programming in Haskell" by user `Alice` for one week. Ensure the checkout is not allowed.
+
+1. Checkin books "The TeXbook" and "Programming in Scheme" by user `Alice`.
+
+1. Checkout book "Programming in Haskell" by user `Alice` for one week. Ensure the checkout is not allowed.
+
+1. Run `PUT /time 2017-12-03T00:00:00+00:00`.
+
+1. Checkout book "Programming in Haskell" by user `Alice` for one week. Ensure the checkout is not allowed.
+
+1. Run `PUT /time 2017-12-10T00:00:00+00:00`.
+
+1. Checkout book "Programming in Haskell" by user `Alice` for one week.
+
+1. Show leases by user `Alice`.
 
  
