@@ -25,8 +25,6 @@
 
 1. Create user `Bruno` with email `bruno@example.com`.
 
-1. List users.
-
 1. Create the author `Donald Knuth`.
 
 1. Create the author `Gerald Sussman`.
@@ -45,6 +43,8 @@ authored by `D. Knuth`, with the categories `Electronic Documents` and `Desktop 
 1. Create the book "Programming in Scheme" with ISBN `978-0894261152`, released in 1988, published by `Scientific Press`, authored by `H. Abelson`, with the categories `Programming Languages`. Add 1 instance.
 
 1. Create the book "Programming in Haskell" with ISBN `978-1316626221`, released in 2016, published by `Cambridge University Press`, authored by `G. Hutton`, with the categories `Mathematics`. Add 1 instance.
+
+1. List all authors.
 
 1. Create the collection "Scheme" with the book "Programming in Scheme".
 
