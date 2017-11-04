@@ -34,7 +34,7 @@
 1. Create the author `Graham Hutton`.
 
 1. Create the book "The TeXbook" with ISBN `978-0201134483`, release in 1984, published by `Addison-Wesley`, 
-authored by `D. Knuth`, with the categories `Electronic Documents` and `Desktop Publishing`.
+authored by `D. Knuth`, with the categories `Electronic Documents` and `Desktop Publishing`. Add 1 instance.
 
 1. Create the book "Surreal Numbers" with ISBN `978-0201038125`, released in 1974, published by `Addison-Wesley`, authored by `D. Knuth`, with the categories `Mathematics`. Add 3 instances.
 
