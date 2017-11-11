@@ -25,10 +25,10 @@ The application must support the additional commands:
 The responses for any successful request must fulfil the following requirements:
 
 * When the response is represented in the HTML format and contains a list, then each item must include a link to the item detail.
-For instance, the HTML document returned on a successful `GET` to `/courses` must include links to each course, pointing to `/courses/{acr}`.
+For instance, the HTML document returned on a successful `GET` to `/books` must include links to each course, pointing to `/books/{bid}`.
 
 * The responses must also contain the links required to ensure the navigability between all the resources, as defined in the following graph.
-For instance, the document returned on a successful `GET` to `/courses/{acr}` must contain a link to `/courses`.
+For instance, the document returned on a successful `GET` to `/books/{bid}` must contain a link to `/books`.
 
 * All the representations must include a link to the root (home) representation.
 
