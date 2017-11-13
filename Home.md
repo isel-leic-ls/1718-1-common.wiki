@@ -8,6 +8,8 @@
 
 [Ambiente de trabalho](environment)
 
+[Evaluation calendar](evaluation_calendar)
+
 ## Enunciados
 
 [Phase 0](phase0)
