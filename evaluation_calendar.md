@@ -6,7 +6,6 @@
 * Grupo 4 - todos os alunos
 * Grupo 10 - todos os alunos
 * Grupo 5 - todos os alunos
-* Grupo 7 - todos os alunos
 
 ## Turno 2 - 4ª-feira, entre as 20:00 e as 21:30
 
@@ -19,6 +18,7 @@
 ## Turno 3 - 4ª-feira, entre as 21:30 e as 23:00
 
 * Grupo 3 - 41475
+* Grupo 7 - todos os alunos
 * Grupo 9 - todos os alunos
 * Grupo 11 - todos os alunos
 * Grupo 12 - todos os alunos
