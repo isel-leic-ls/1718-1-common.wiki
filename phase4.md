@@ -28,7 +28,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * Create the `settings.gradle` file with the project name.
 * Create the `Procfile` file with the Heroku project name and the activation string.
 * On the command line, do `heroku login`.
-* On the command line, inside the project root folder, do `heroku git:remote -a isel-ls-1718-2-gXX`. This will create a Git remote pointing to the Heroku repository.
+* On the command line, inside the project root folder, do `heroku git:remote -a isel-ls-1718-1-gXX`. This will create a Git remote pointing to the Heroku repository.
 
 ### Use the Google Books API
 
