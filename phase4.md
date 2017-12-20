@@ -60,4 +60,4 @@ For instance:
 
 ### Delivery
 
-The completed project must be delivery until December 23 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
+The completed project must be delivery until ~~December 23~~ January 6 2018 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
