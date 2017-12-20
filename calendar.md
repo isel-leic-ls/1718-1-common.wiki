@@ -5,7 +5,8 @@
 * Entrega da etapa 1 até 14 de Outubro.
 * Entrega da etapa 2 até 4 de Novembro.
 * Entrega da etapa 3 até 2 de Dezembro.
-* Entrega da versão final até 22 de Dezembro
+* Entrega da versão final até ~~22 de Dezembro~~ 6 de Janeiro de 2018
+
 
 ## Semanas ##
 
