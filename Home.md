@@ -10,7 +10,7 @@
 
 [Evaluation calendar](evaluation_calendar)
 
-[Final project discussion calendar](discussion_calendar)
+[Project discussion calendar](discussion_calendar)
 
 ## Enunciados
 
