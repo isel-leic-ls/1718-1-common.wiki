@@ -10,6 +10,8 @@
 
 [Evaluation calendar](evaluation_calendar)
 
+[Final project discussion calendar](discussion_calendar)
+
 ## Enunciados
 
 [Phase 0](phase0)
