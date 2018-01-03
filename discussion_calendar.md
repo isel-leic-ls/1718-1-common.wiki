@@ -18,6 +18,6 @@
 
 ## Sábado, dia 13 de Janeiro ##
 
-* 09:30-11:00 - disponível, colocar número de grupo
+* 09:30-11:00 - Grupo 11(* email)
 * 11:00-12:30 - Grupo 12
 * 12:30-14:00 - Grupo 14
