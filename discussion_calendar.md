@@ -8,7 +8,7 @@
 * 15:30-17:00 - Grupo 4
 * 17:30-18:30 - Grupo 9
 * 20:00-21:30 - Grupo 13
-* 21:30-23:00 - disponível, colocar número de grupo
+* 21:30-23:00 - Grupo 1
 
 ## Quarta-feira, dia 10 de Janeiro ##
 
