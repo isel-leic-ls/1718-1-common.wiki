@@ -2,7 +2,7 @@
 
 ## Terça-feira, dia 9 de Janeiro ##
 
-* 09:30-11:00 - disponível, colocar número de grupo
+* 09:30-11:00 - Grupo 8
 * 11:00-12:30 - Grupo 5
 * 14:00-15:30 - Grupo 10
 * 15:30-17:00 - Grupo 4
