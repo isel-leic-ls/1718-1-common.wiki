@@ -7,7 +7,7 @@
 * 14:00-15:30 - disponível, colocar número de grupo
 * 15:30-17:00 - disponível, colocar número de grupo
 * 17:30-18:30 - disponível, colocar número de grupo
-* 20:00-21:30 - disponível, colocar número de grupo
+* 20:00-21:30 - Grupo 13
 * 21:30-23:00 - disponível, colocar número de grupo
 
 ## Quarta-feira, dia 10 de Janeiro ##
