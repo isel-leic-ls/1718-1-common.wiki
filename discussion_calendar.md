@@ -13,7 +13,7 @@
 ## Quarta-feira, dia 10 de Janeiro ##
 
 * 18:30-20:00 - Grupo 2
-* 20:00-21:30 - disponível, colocar número de grupo
+* 20:00-21:30 - Grupo 7
 * 21:30-23:00 - disponível, colocar número de grupo
 
 ## Sábado, dia 13 de Janeiro ##
