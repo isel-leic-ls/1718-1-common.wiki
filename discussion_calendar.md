@@ -6,7 +6,7 @@
 * 11:00-12:30 - Grupo 5
 * 14:00-15:30 - disponível, colocar número de grupo
 * 15:30-17:00 - Grupo 4
-* 17:30-18:30 - disponível, colocar número de grupo
+* 17:30-18:30 - Grupo 9
 * 20:00-21:30 - Grupo 13
 * 21:30-23:00 - disponível, colocar número de grupo
 
