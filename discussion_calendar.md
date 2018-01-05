@@ -21,3 +21,4 @@
 * 09:30-11:00 - Grupo 11(* email)
 * 11:00-12:30 - Grupo 12
 * 12:30-14:00 - Grupo 14
+* 15:00-16:30 - Grupo 3 (a título condicional)
